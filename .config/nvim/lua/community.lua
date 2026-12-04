@@ -6,6 +6,9 @@
 return {
   "AstroNvim/astrocommunity",
 
+  -- AI autocomplete
+  { import = "astrocommunity.completion.copilot-lua-cmp" },
+
   -- Media
   { import = "astrocommunity.media.codesnap-nvim" },
 
@@ -15,8 +18,8 @@ return {
   { import = "astrocommunity.pack.yaml" },
   { import = "astrocommunity.pack.markdown" },
 
-  -- Markdown 
-  { import= "astrocommunity.markdown-and-latex.markview-nvim" },
+  -- Markdown
+  { import = "astrocommunity.markdown-and-latex.markview-nvim" },
 
   -- Lsp
   { import = "astrocommunity.lsp.lsp-lens-nvim" },
@@ -42,4 +45,5 @@ return {
   { import = "astrocommunity.recipes.heirline-vscode-winbar" },
   { import = "astrocommunity.recipes.astrolsp-no-insert-inlay-hints" },
   { import = "astrocommunity.recipes.vscode-icons" },
+  { import = "astrocommunity.motion.mini-surround"}
 }
