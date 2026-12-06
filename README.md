@@ -16,11 +16,12 @@ Repo ini dibuat supaya waktu fresh install Arch, tinggal clone dan apply — sem
 | Brave Browser | Chromium-based browser (config flag X11) | [brave.com](https://brave.com/) |
 | GNU Stow | Symlink manager untuk dotfiles | [gnu.org/software/stow](https://www.gnu.org/software/stow/) |
 | WezTerm | WezTerm is a powerful cross-platform terminal emulator and multiplexer implemented Rust | [WezTerm](https://wezterm.org/) |
+| Yazi | Terminal file manager | [github.com/sxyazi/yazi](https://github.com/sxyazi/yazi) |
+| fzf | Fuzzy finder with catppuccin-mocha theme | [github.com/junegunn/fzf](https://github.com/junegunn/fzf) |
 
 ## Prerequisites
 
 Pastikan sudah ter-install:
-
 - [ ] `git`
 - [ ] `stow`
 
@@ -33,7 +34,7 @@ sudo pacman -S git stow
 Install semua tools sekaligus:
 
 ```bash
-sudo pacman -S neovim lazygit lazydocker superfile bat cava wezterm less nodejs ripgrep npm
+sudo pacman -S neovim lazygit lazydocker superfile bat cava wezterm less nodejs ripgrep npm yazi fzf 
 ```
 
 > **Note:** `brave-bin` mungkin perlu di-install via AUR (yay/paru) (Optional):
@@ -69,7 +70,7 @@ Setelah `stow .`, jalankan langkah berikut:
 
 ## Struktur Folder
 
-```
+```text
 dotfiles/
 ├── .config/
 │   ├── nvim/              # Neovim (AstroVim)
