@@ -56,7 +56,7 @@ cd ~/dotfiles
 stow .
 ```
 
-> Ini akan membuat symlink dari `~/dotfiles/.config/*` ke `~/.config/*`.
+> Ini akan membuat symlink dari `~/dotfiles/*` ke `~/.*` (home directory).
 
 ## Post-Install
 
@@ -72,42 +72,52 @@ Setelah `stow .`, jalankan langkah berikut:
 
 ```text
 dotfiles/
-├── .config/
-│   ├── nvim/              # Neovim (AstroVim)
-│   │   ├── init.lua
-│   │   ├── lua/
-│   │   │   ├── lazy_setup.lua
-│   │   │   ├── polish.lua
-│   │   │   └── plugins/   # Plugin configurations
-│   │   │       ├── astrocore.lua    # Core keymaps & options
-│   │   │       ├── astrolsp.lua     # LSP configurations
-│   │   │       ├── astroui.lua      # UI customizations
-│   │   │       ├── mason.lua        # LSP/formatter installer
-│   │   │       ├── treesitter.lua   # Syntax highlighting
-│   │   │       ├── none-ls.lua      # Linting & formatting
-│   │   │       └── user.lua         # Custom user plugins
-│   │   └── lazy-lock.json
+├── bat/
+│   └── themes/            # Catppuccin & custom themes
+├── cava/
+│   ├── config
+│   ├── themes/
+│   └── shaders/
+├── fzf/
+│   └── catppuccin-mocha.sh
+├── lazydocker/
+│   └── config.yml
+├── lazygit/
+│   └── config.yml
+├── nvim/
+│   ├── .gitignore
+│   ├── .luarc.json
+│   ├── .neoconf.json
+│   ├── .stylua.toml
+│   ├── init.lua
+│   ├── lazy-lock.json
+│   ├── lua/
+│   │   ├── lazy_setup.lua
+│   │   ├── polish.lua
+│   │   ├── plugins/
+│   │   │   ├── astrocore.lua    # Core keymaps & options
+│   │   │   ├── astrolsp.lua     # LSP configurations
+│   │   │   ├── astroui.lua      # UI customizations
+│   │   │   ├── mason.lua        # LSP/formatter installer
+│   │   │   ├── treesitter.lua   # Syntax highlighting
+│   │   │   ├── none-ls.lua      # Linting & formatting
+│   │   │   └── user.lua         # Custom user plugins
+│   │   └── README.md
 │   │
-│   ├── cava/              # Audio visualizer
-│   │   ├── config
-│   │   ├── themes/
-│   │   └── shaders/
-│   │
-│   ├── lazygit/           # LazyGit config
-│   ├── lazydocker/        # LazyDocker config
-│   ├── superfile/         # Superfile config & hotkeys
-│   │   ├── config.toml
-│   │   ├── hotkeys.toml
-│   │   └── theme/         # 15+ color themes
-│   │
-│   ├── bat/               # bat themes
-│   │   └── themes/        # Catppuccin & custom themes
-│   │
-│   ├── wezterm/           # Wezterm terminal
-│   │   └── wezterm.lua        
-│   │
-│   └── brave-flags.conf   # Flag X11 untuk Brave
-│
+├── starship/
+│   └── starship.toml
+├── superfile/
+│   ├── config.toml
+│   ├── config.toml.bak-1841028024
+│   ├── hotkeys.toml
+│   └── hotkeys.toml.bak
+├── tmux/
+│   └── .tmux.conf
+├── wezterm/
+│   └── wezterm.lua
+├── yazi/
+│   ├── theme.toml
+│   └── yazi.toml
 └── README.md
 ```
 
@@ -120,7 +130,7 @@ dotfiles/
 - **Syntax:** Treesitter untuk highlighting
 - **Plugins:** 7 custom configurations (astrocore, astrolsp, astroui, mason, treesitter, none-ls, user)
 
-### Neovim Keybinds (Default AstroVim)
+### Neovim Keybinds (Default AstroViv)
 
 | Shortcut | Action |
 |----------|--------|
@@ -134,7 +144,7 @@ dotfiles/
 
 ## Catatan
 
-- **Backup dulu** — Kalau sudah ada config lama di `~/.config/`, backup sebelum `stow .` supaya tidak tertimpa.
-- **Konflik stow** — Kalau ada error conflict, hapus/pindah file yang bentrok di `~/.config/` lalu ulangi `stow .`.
+- **Backup dulu** — Kalau sudah ada config lama di `~/dotfiles/`, backup sebelum `stow .` supaya tidak tertimpa.
+- **Konflik stow** — Kalau ada error conflict, hapus/pindah file yang bentrok di `~/dotfiles/` lalu ulangi `stow .`.
 - **Uninstall** — Untuk cabut semua symlink: `cd ~/dotfiles && stow -D .`
 - **AstroNvim Updates** — Jalankan `:AstroUpdate` di dalam Neovim untuk update framework dan plugins.

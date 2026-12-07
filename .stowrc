@@ -1,0 +1,7 @@
+--target=~/.config
+
+--ignore=.stowrc
+--ignore=CLAUDE.md
+--ignore=AGENTS.md
+--ignore=README.md
+--ignore=nvim-lazyvim
