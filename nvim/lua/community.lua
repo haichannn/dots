@@ -33,6 +33,7 @@ return {
   { import = "astrocommunity.colorscheme.nordic-nvim" },
 
   -- Tools
+  { import = "astrocommunity.file-explorer.yazi-nvim" },
   { import = "astrocommunity.docker.lazydocker" },
   { import = "astrocommunity.test.neotest" },
 
